@@ -13,6 +13,19 @@
         "ExportPluginNew"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "ExportPluginNew1",
+      "ProductDescription": "",
+      "ProductVersion": "1",
+      "ProductAuthor": "karthik",
+      "ProductCreatedOn": "2026-11-27T14:01:09Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "ExportPluginNew1"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
