@@ -1,0 +1,20 @@
+{
+  "ManagerType": "Product",
+  "Products": [
+    {
+      "ProductName": "Export Test-debug",
+      "ProductDescription": "",
+      "ProductVersion": "1",
+      "ProductAuthor": "karthik",
+      "ProductCreatedOn": "2026-11-27T12:51:05Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Export",
+        "Test",
+        "debug"
+      ],
+      "Category": "Enterprise"
+    }
+  ]
+}
