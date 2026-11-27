@@ -26,6 +26,19 @@
         "ExportPluginNew1"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "ExportTestNewPlugin",
+      "ProductDescription": "",
+      "ProductVersion": "1",
+      "ProductAuthor": "karthik",
+      "ProductCreatedOn": "2026-11-27T14:21:29Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "ExportTestNewPlugin"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
