@@ -52,6 +52,19 @@
         "PluginTestNew"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "PluginTestNew01",
+      "ProductDescription": "",
+      "ProductVersion": "1",
+      "ProductAuthor": "karthik",
+      "ProductCreatedOn": "2026-11-27T18:24:04Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "PluginTestNew01"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
