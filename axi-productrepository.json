@@ -15,6 +15,20 @@
         "debug"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "ExportPlugin-debug",
+      "ProductDescription": "",
+      "ProductVersion": "1",
+      "ProductAuthor": "karthik",
+      "ProductCreatedOn": "2026-11-27T13:57:29Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "ExportPlugin",
+        "debug"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
