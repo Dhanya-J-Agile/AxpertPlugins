@@ -29,6 +29,20 @@
         "debug"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Z-PlgPushTest",
+      "ProductDescription": "",
+      "ProductVersion": "1",
+      "ProductAuthor": "karthik",
+      "ProductCreatedOn": "2026-12-02T05:55:48Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Z",
+        "PlgPushTest"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
